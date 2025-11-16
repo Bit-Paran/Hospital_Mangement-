@@ -1,0 +1,3 @@
+101|doc101|Anil Gupta|ortho|4257777567|9|anilgupta04@gmail.com|mon-wed|10|16
+9060336|d123|Sunil Kuma|ortho|5698432567|15|sunilkuma@gmail.com|Mon-Fri|9|17
+11681776|doc111|Arvind Singh|Ortho|6549032135|7|xyzzz@gmail.com|mon-fri|10|17
